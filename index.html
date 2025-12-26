@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Ян Непомнящий</title>
+                <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1 id="main-title">Ян Непомнящий</h1>
+            <div class="subtitle">Российский шахматист, гроссмейстер</div>
+            
+            <div class="color-controls">
+                <h3>Изменить цвет заголовка:</h3>
+                <button class="color-btn" onclick="changeTitleColor('#e74c3c')" style="background: #e74c3c;">Красный</button>
+                <button class="color-btn" onclick="changeTitleColor('#3498db')" style="background: #3498db;">Синий</button>
+                <button class="color-btn" onclick="changeTitleColor('#27ae60')" style="background: #27ae60;">Зеленый</button>
+                <button class="color-btn" onclick="changeTitleColor('#f39c12')" style="background: #f39c12;">Оранжевый</button>
+                <button class="color-btn" onclick="changeTitleColor('#9b59b6')" style="background: #9b59b6;">Фиолетовый</button>
+                <button class="color-btn" onclick="resetTitleColor()" style="background: #2c3e50;">Сбросить</button>
+            </div>
+            
+            <div class="photo">
+                <img src="https://news.store.rambler.ru/img/011a1f66f4a2d0de1e3b3608c792382c?img-format=auto&img-1-resize=height:350,fit:max&img-2-filter=sharpen" alt="Ян Непомнящий">
+            </div>
+            
+            <h2>Биография</h2>
+            <p>Ян Александрович Непомнящий родился 14 июля 1990 года в Брянске. Научился играть в шахматы в 4,5 года. С пяти лет занимался у тренера Валентина Евдокименко.</p>
+            <p>В 2011 году окончил факультет журналистики Российского государственного социального университета в Москве.</p>
+            
+            <div class="info-block">
+                <p><strong>Дата рождения:</strong> 14 июля 1990 года</p>
+                <p><strong>Место рождения:</strong> Брянск, Россия</p>
+                <p><strong>Рейтинг Эло:</strong> 2742</p>
+                <p><strong>Звание:</strong> Гроссмейстер</p>
+            </div>
+            
+            <!-- Flexbox контейнер -->
+            <h2>Ключевые турниры</h2>
+            <div class="flex-container">
+                <div class="flex-item">
+                    <div class="tournament-name">Чемпионат мира</div>
+                    <div class="tournament-year">2021, 2023</div>
+                    <div class="tournament-result">Финалист</div>
+                </div>
+                <div class="flex-item">
+                    <div class="tournament-name">Чемпионат России</div>
+                    <div class="tournament-year">2010, 2020</div>
+                    <div class="tournament-result">Победитель</div>
+                </div>
+                <div class="flex-item">
+                    <div class="tournament-name">Кубок мира</div>
+                    <div class="tournament-year">2019</div>
+                    <div class="tournament-result">Полуфинал</div>
+                </div>
+            </div>
+            
+            <!-- Grid контейнер -->
+            <h2>Шахматные фигуры</h2>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <div class="piece-icon">♔</div>
+                    <div class="piece-name">Король</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">♕</div>
+                    <div class="piece-name">Ферзь</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">♖</div>
+                    <div class="piece-name">Ладья</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">♗</div>
+                    <div class="piece-name">Слон</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">♘</div>
+                    <div class="piece-name">Конь</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">♙</div>
+                    <div class="piece-name">Пешка</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">🎯</div>
+                    <div class="piece-name">Тактика</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">⚡</div>
+                    <div class="piece-name">Блиц</div>
+                </div>
+                <div class="grid-item">
+                    <div class="piece-icon">🏆</div>
+                    <div class="piece-name">Победа</div>
+                </div>
+            </div>
+            
+            <h2>Сравнение рейтинга</h2>
+            <div class="calculator">
+                <input type="number" id="userRating" class="rating-input" placeholder="Введите ваш рейтинг Эло" min="0" max="3000">
+                    <button class="compare-btn" onclick="compareRatings()">Сравнить с гроссмейстерами</button>
+                    
+                    <div id="comparisonResults">
+                        <!-- Результаты появятся здесь -->
+                    </div>
+            </div>
+            
+            <h2>Шахматная карьера</h2>
+            <p>Ян начал выступать на турнирах в конце 1990-х годов. В 2007 году выполнил норму гроссмейстера и победил на турнире «Юные звёзды мира».</p>
+            <p>Дважды участвовал в матчах за звание чемпиона мира в 2021 и 2023 годах против Магнуса Карлсена.</p>
+            
+            <h2>Достижения</h2>
+            <p>• Двукратный чемпион России (2010, 2020)</p>
+            <p>• Участник матчей за звание чемпиона мира (2021, 2023)</p>
+            <p>• Чемпион мира по блиц-шахматам (2024)</p>
+            <p>• Победитель командного чемпионата мира (2013, 2019)</p>
+            
+            <h2>Киберспорт</h2>
+            <p>Ян также известен своей киберспортивной деятельностью. Он играл в Dota 2 и Hearthstone, выиграл ASUS Cup Winter-2011 по Dota 2.</p>
+            <p>Ведет популярные стримы на Twitch, где разбирает шахматные партии и общается с поклонниками.</p>
+            
+            <!-- Форма обратной связи в конце сайта -->
+            <h2>Обратная связь</h2>
+            <div class="contact-form">
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Ваше имя:</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Введите ваше имя" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="email">Ваш Email:</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="Введите ваш email" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+                </form>
+                
+                <div id="formMessage" class="message"></div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px; color: #666; font-size: 14px;">
+                © 2025 Сайт о Яне Непомнящем
+            </div>
+        </div>
+        <script src="script.js" defer></script>
+    </body>
+</html>
